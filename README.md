@@ -109,7 +109,7 @@ GitHub Markdown üzerinde renklendirilmiş özel bildirim kutuları oluşturmak 
 > [!WARNING]
 > Yazı
 
-> [!CAUPTİON]
+> [!CAUTION]
 > Yazı
 ```
 
