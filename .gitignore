@@ -1,0 +1,18 @@
+# ---------- Geçici dosyalar ----------
+*.tmp
+*.bak
+*.log
+
+# ---------- İşletim sistemi ----------
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# ---------- Editör ----------
+.vscode/
+.idea/
+*.swp
+*~
